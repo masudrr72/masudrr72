@@ -1,41 +1,50 @@
-<div align="center">
-  <!-- Animated Typing Header -->
-  <a href="https://portfolio-five-kappa-iuofv0ivbv.vercel.app/">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+# 👋 Hi, I'm Masudur Rahman
 
-  <!-- Interactive Action Buttons -->
-  <p>
-    <a href="https://portfolio-five-kappa-iuofv0ivbv.vercel.app/"><img src="https://shields.io🌐_Live_Portfolio-38BDF8?style=for-the-badge&logoColor=black" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/masudur-rahman-4b91a3327/"><img src="https://shields.ioLinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:masudaucb1303@gmail.com"><img src="https://shields.ioEmail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://kaggle.com"><img src="https://shields.ioKaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  </p>
-</div>
+> **Data Science | Machine Learning | Data Analytics**  
+> Building end-to-end data and machine learning systems—from multi-table relational SQL extraction and validation to XGBoost models, interactive dashboards, and Dockerized APIs.
+
+🌐 **[Live Portfolio Website](https://vercel.app)** &nbsp;•&nbsp; 💼 **[LinkedIn](https://linkedin.com)** &nbsp;•&nbsp; 📊 **[Kaggle](https://kaggle.com)** &nbsp;•&nbsp; 📧 **masudaucb1303@gmail.com**
 
 ---
 
-### 👨‍💻 About Me & Core Focus
-Recent graduate building end-to-end data and machine learning systems—from **multi-table relational SQL extraction and validation** to **XGBoost models, interactive dashboards, and Dockerized APIs**.
-
-* 🎯 **Target Tracks:** Data Science • Machine Learning Engineering • Data Analytics
-* ⚙️ **Core Tech Stack:** `Python` • `SQL (PostgreSQL)` • `MongoDB` • `Pandas` • `NumPy` • `Scikit-learn` • `XGBoost` • `Power BI` • `Excel` • `Streamlit` • `FastAPI` • `Docker` • `GitHub Actions` • `Azure` • `Render`
+> [!TIP]
+> **Currently Open to Opportunities:** Seeking internships and entry-level roles in **Data Science, Machine Learning Engineering, and Data Analytics**. Explore my live projects and interactive demos on my **[Portfolio Website](https://vercel.app)**.
 
 ---
 
-### 🚀 Featured Projects *(Click to Explore)*
+### ⚙️ How I Build Systems (My Core Workflow)
 
-| Project | Core Architecture & Impact | Live / Repo |
+```text
+[Relational SQL / NoSQL] ➔ [Schema & Quality Validation] ➔ [Feature Engineering & XGBoost] ➔ [FastAPI + Docker + CI/CD]
+```
+
+---
+
+### 🚀 Featured End-to-End Projects
+
+| Project | Key Highlights & Business Impact | Explore |
 | :--- | :--- | :---: |
-| **📡 Telco Customer Churn** | Direct SQL relational ingestion over MongoDB Atlas, GridFS registry, FastAPI & Streamlit UI, CI/CD to Render | [Code](https://github.com/masudrr72/Telco-Customer-Churn-Prediction) |
-| **🏥 Healthcare Claims Audit** | 3-layer PostgreSQL database auditing 250k+ records via Window Functions, CTEs & Regex (100% recall) | [Code](https://github.com/masudrr72/Healthcare-Claims-Data-Quality-Revenue-Reconciliation-Audit-System) |
-| **🚗 Vehicle Insurance MLOps** | Cross-sell prediction with MLflow tracking, Azure Blob registry & automated Azure Web App deployment | [Code](https://github.com/masudrr72/Vehicle-Insurance-Domain-MLops) • [Demo](https://azurewebsites.net) |
+| **📡 Telco Customer Churn Prediction** | Direct SQL relational ingestion over MongoDB Atlas, GridFS model registry, real-time FastAPI & Streamlit UI, automated CI/CD to Render | **[GitHub Repo](https://github.com)** |
+| **🏥 Healthcare Claims Audit System** | 3-layer PostgreSQL architecture auditing 250,000+ transactions using Window Functions, CTEs & Regex with **100% anomaly recall** | **[GitHub Repo](https://github.com)** |
+| **🚗 Vehicle Insurance MLOps Pipeline** | Cross-sell propensity prediction with MLflow experiment tracking, Azure Blob model registry & automated Azure Web App deployment | **[GitHub Repo](https://github.com)** • **[Live Demo](https://azurewebsites.net)** |
+
+<details>
+<summary><b>🔍 Click to expand: Technical Architecture & Engineering Details</b></summary>
+<br>
+
+- **Telco Customer Churn:** Replaced static CSV workflows with dynamic multi-table SQL joins, automated data validation checks, and low-latency REST endpoints (`/predict`, `/train`, `/health`).
+- **Healthcare Claims Audit:** Engineered a deterministic Python anomaly injector (70 controlled billing errors across 4 RCM scenarios) and built a Streamlit triage queue for financial reconciliation.
+- **Vehicle Insurance MLOps:** Separated experiment tracking (MLflow) from production deployment authority (Azure Blob Storage) using modular, artifact-driven pipelines.
+
+</details>
 
 ---
 
-### 📊 Live GitHub Snapshot
+### 🛠️ Technical Stack
 
-<div align="center">
-  <img height="155em" src="https://vercel.app" />
-  <img height="155em" src="https://vercel.app" />
-</div>
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Programming & Querying** | `Python` • `SQL (PostgreSQL)` • `Regex` |
+| **Data Science & ML** | `Pandas` • `NumPy` • `Scikit-learn` • `XGBoost` • `Feature Engineering` |
+| **Analytics & Visualization** | `Power BI` • `Microsoft Excel` • `Streamlit` • `Matplotlib` • `Seaborn` |
+| **MLOps, Databases & Cloud** | `FastAPI` • `Docker` • `GitHub Actions (CI/CD)` • `MongoDB Atlas & GridFS` • `Azure` • `Render` |
