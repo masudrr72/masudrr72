@@ -1,36 +1,41 @@
-## 👋 Hi, I'm Masudur Rahman!
+<div align="center">
+  <!-- Animated Typing Header -->
+  <a href="https://portfolio-five-kappa-iuofv0ivbv.vercel.app/">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
 
-**Data Science | Machine Learning | Data Analytics**  
-Recent graduate building end-to-end data and machine learning systems—from multi-table relational SQL extraction and validation to XGBoost models, interactive dashboards, and Dockerized APIs.
-
-🌐 **Live Portfolio:** [Visit My Portfolio Website](https://portfolio-five-kappa-iuofv0ivbv.vercel.app/)  
-💼 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/masudur-rahman-4b91a3327/) 
-📧 **Email:** masudaucb1303@gmail.com
+  <!-- Interactive Action Buttons -->
+  <p>
+    <a href="https://portfolio-five-kappa-iuofv0ivbv.vercel.app/"><img src="https://shields.io🌐_Live_Portfolio-38BDF8?style=for-the-badge&logoColor=black" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/masudur-rahman-4b91a3327/"><img src="https://shields.ioLinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:masudaucb1303@gmail.com"><img src="https://shields.ioEmail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://kaggle.com"><img src="https://shields.ioKaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  </p>
+</div>
 
 ---
 
-### 🚀 Featured Projects
-1. **[Telco Customer Churn Prediction](https://github.com/masudrr72/Telco-Customer-Churn-Prediction)** — End-to-End MLOps & Analytics System (`Python`, `SQL`, `XGBoost`, `FastAPI`, `Docker`)
-2. **[Healthcare Claims Audit System](https://github.com/masudrr72/Healthcare-Claims-Data-Quality-Revenue-Reconciliation-Audit-System)** — SQL & Regex Billing Anomaly Detection (`PostgreSQL`, `SQL`, `Python`, `Streamlit`)
-3. **[Vehicle Insurance MLOps Pipeline](https://github.com/masudrr72/Vehicle-Insurance-Domain-MLops)** — Cloud Deployment & Experiment Tracking (`XGBoost`, `MLflow`, `Azure`, `Docker`)
+### 👨‍💻 About Me & Core Focus
+Recent graduate building end-to-end data and machine learning systems—from **multi-table relational SQL extraction and validation** to **XGBoost models, interactive dashboards, and Dockerized APIs**.
+
+* 🎯 **Target Tracks:** Data Science • Machine Learning Engineering • Data Analytics
+* ⚙️ **Core Tech Stack:** `Python` • `SQL (PostgreSQL)` • `MongoDB` • `Pandas` • `NumPy` • `Scikit-learn` • `XGBoost` • `Power BI` • `Excel` • `Streamlit` • `FastAPI` • `Docker` • `GitHub Actions` • `Azure` • `Render`
 
 ---
 
-### 🛠️ Core Tech Stack
-- **Languages & Databases:** Python, SQL, PostgreSQL, MongoDB
-- **ML & Data Analytics:** Pandas, NumPy, Scikit-learn, XGBoost, Power BI, Excel, Streamlit
-- **Deployment & MLOps:** FastAPI, Docker, GitHub Actions, Azure, Render
-<!--
-**masudrr72/masudrr72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Featured Projects *(Click to Explore)*
 
-Here are some ideas to get you started:
+| Project | Core Architecture & Impact | Live / Repo |
+| :--- | :--- | :---: |
+| **📡 Telco Customer Churn** | Direct SQL relational ingestion over MongoDB Atlas, GridFS registry, FastAPI & Streamlit UI, CI/CD to Render | [Code](https://github.com/masudrr72/Telco-Customer-Churn-Prediction) |
+| **🏥 Healthcare Claims Audit** | 3-layer PostgreSQL database auditing 250k+ records via Window Functions, CTEs & Regex (100% recall) | [Code](https://github.com/masudrr72/Healthcare-Claims-Data-Quality-Revenue-Reconciliation-Audit-System) |
+| **🚗 Vehicle Insurance MLOps** | Cross-sell prediction with MLflow tracking, Azure Blob registry & automated Azure Web App deployment | [Code](https://github.com/masudrr72/Vehicle-Insurance-Domain-MLops) • [Demo](https://azurewebsites.net) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📊 Live GitHub Snapshot
+
+<div align="center">
+  <img height="155em" src="https://vercel.app" />
+  <img height="155em" src="https://vercel.app" />
+</div>
