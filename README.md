@@ -3,7 +3,7 @@
 **Data Science | Machine Learning | Data Analytics**  
 Recent graduate building end-to-end data and machine learning systems—from multi-table relational SQL extraction and validation to XGBoost models, interactive dashboards, and Dockerized APIs.
 
-🌐 **Live Portfolio:** [Visit My Portfolio Website]([YOUR_PORTFOLIO_WEBSITE_LINK_HERE](https://portfolio-five-kappa-iuofv0ivbv.vercel.app/))  
+🌐 **Live Portfolio:** [Visit My Portfolio Website](https://portfolio-five-kappa-iuofv0ivbv.vercel.app/)  
 💼 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/masudur-rahman-4b91a3327/) 
 📧 **Email:** masudaucb1303@gmail.com
 
